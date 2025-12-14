@@ -1,0 +1,205 @@
+{
+  "info": {
+    "_postman_id": "mern-auth-collection-001",
+    "name": "MERN Auth + Tasks API",
+    "description": "Postman collection for testing MERN Auth + Task Management backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Admin User\",\n  \"email\": \"admin3@test.com\",\n  \"password\": \"123456\",\n  \"role\": \"admin\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/users",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","users"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin3@test.com\",\n  \"password\": \"123456\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/users/auth",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","users","auth"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Logout User",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/users/logout",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","users","logout"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Profile",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/users/profile",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","users","profile"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Profile",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Updated Admin\",\n  \"email\": \"admin3@test.com\",\n  \"password\": \"newpassword123\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/users/profile",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","users","profile"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Tasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/tasks",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","tasks"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Task",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"New Task\",\n  \"description\": \"This is a test task\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/tasks",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","tasks"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Task By ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/tasks/:id",
+          "protocol": "http",
+          "host": ["127.0.0.1t"],
+          "port": "5002",
+          "path": ["api","tasks",":id"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Task",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Updated Task\",\n  \"description\": \"Updated description\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/tasks/:id",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","tasks",":id"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Task",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5002/api/tasks/:id",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5002",
+          "path": ["api","tasks",":id"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
